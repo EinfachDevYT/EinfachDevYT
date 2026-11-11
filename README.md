@@ -116,7 +116,7 @@
 
 <p align="center">
   Du brauchst ein Script, eine Website oder einen Bot? Schreib mir einfach! 🌸<br/><br/>
-  <a href="https://einfachdev.de"><img src="assets/btn-cta.svg" height="50" alt="Auftrag anfragen" /></a>
+  <a href="https://clyve.dev"><img src="assets/btn-cta.svg" height="50" alt="Auftrag anfragen" /></a>
 </p>
 
 <!-- ════════════════════════════  FOOTER  ════════════════════════════ -->
