@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 40" width="50" height="40" role="img" aria-label="Visits">
+<defs>
+<radialGradient id="g"><stop offset="0" stop-color="#A855F7" stop-opacity=".6"/><stop offset=".55" stop-color="#A855F7" stop-opacity=".2"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><path d="M20 0H50V40H20A20 20 0 0 1 20 0z"/></clipPath>
+</defs>
+<g clip-path="url(#c)"><rect width="50" height="40" fill="#1A1430"/>
+<circle cx="27" cy="20" r="21" fill="url(#g)"><animate attributeName="opacity" values=".6;1;.6" dur="4s" repeatCount="indefinite"/></circle></g>
+<path d="M15.500 20C18 15.400 22 13 27 13s9 2.400 11.500 7C36 24.600 32 27 27 27s-9-2.400-11.500-7z" fill="none" stroke="#E9D5FF" stroke-width="1.800" stroke-linejoin="round"/>
+<circle cx="27" cy="20" r="3.400" fill="#C4B5FD"><animate attributeName="cx" values="27;27;30;30;24;24;27" keyTimes="0;.4;.46;.62;.68;.84;.9" dur="7s" repeatCount="indefinite"/></circle>
+</svg>

@@ -13,6 +13,10 @@
   <a href="https://einfachdev.de"><img src="assets/card-portfolio.svg" width="49%" alt="einfachdev.de, my website" /></a>
 </p>
 
+<p align="center">
+  <img src="assets/visits-left.svg" height="40" alt="" /><img src="https://hits.sh/github.com/EinfachDevYT.svg?style=for-the-badge&label=VISITS&extraCount=113&color=6D28D9&labelColor=1A1430" height="40" alt="Profile visits" /><img src="assets/visits-right.svg" height="40" alt="" />
+</p>
+
 <p align="center"><img src="assets/void-divider.svg" width="100%" alt="" /></p>
 
 <h2 align="center">About me</h2>
