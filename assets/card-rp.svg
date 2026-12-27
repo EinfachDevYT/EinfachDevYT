@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 104" role="img" aria-label="VionRP: Our German GTA Enhanced RP server">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1A1430"/><stop offset="1" stop-color="#0D0A17"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34D399"/><stop offset=".55" stop-color="#34D399" stop-opacity=".25"/><stop offset="1" stop-color="#34D399" stop-opacity=".6"/></linearGradient>
+<linearGradient id="hi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="g"><stop offset="0" stop-color="#34D399" stop-opacity="0.38"/><stop offset=".5" stop-color="#34D399" stop-opacity="0.144"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></radialGradient>
+<clipPath id="rc"><rect x="1" y="1" width="418" height="102" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#rc)"><rect width="420" height="104" fill="url(#bg)"/><ellipse cx="50" cy="52" rx="170" ry="110" fill="url(#g)"><animate attributeName="opacity" values=".7;1;.7" dur="5s" repeatCount="indefinite"/></ellipse><rect width="420" height="46" fill="url(#hi)"/></g>
+<rect x="1" y="1" width="418" height="102" rx="18" fill="none" stroke="url(#bd)" stroke-width="1.500"/>
+<rect x="24" y="26" width="52" height="52" rx="15" fill="#34D399" fill-opacity=".16" stroke="#34D399" stroke-opacity=".5"/>
+<g transform="translate(36.500 38.500) scale(1.125)"><g fill="none" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.500" y="4" width="17" height="7" rx="2"/><rect x="3.500" y="13" width="17" height="7" rx="2"/><path d="M7.200 7.500h.01M7.200 16.500h.01M11 7.500h5.500M11 16.500h5.500"/></g></g>
+<text x="96" y="49" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="700" fill="#F7F3FF">VionRP</text>
+<text x="96" y="74" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="500" fill="#C4B5FD">Our German GTA Enhanced RP server</text>
+<path d="M381 35l10-10M383 25h8v8" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

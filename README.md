@@ -1,125 +1,105 @@
-<!-- ════════════════════════════  HERO  ════════════════════════════ -->
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="EinfachDev — FiveM Scripts · Websites · Discord Bots" />
+  <img src="assets/hero.svg" width="100%" alt="EinfachDev: FiveM scripts, websites and Discord bots. Developer from Saarland, Germany." />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=620&lines=Hey%2C+ich+bin+Joshua+%F0%9F%8C%B8;Developer+aus+dem+Saarland;Das+entwickle+ich+f%C3%BCr+dich+%E2%86%93;Discord+Bots+mit+discord.py;FiveM+Scripts+in+Lua;Websites+mit+PHP+%26+JavaScript" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=A855F7&center=true&vCenter=true&width=620&lines=Hey%2C+I'm+Joshua+%F0%9F%91%8B;FiveM+scripts+in+Lua;Websites+in+PHP+%26+JavaScript;Discord+bots+in+Python;Desktop+pets+in+TypeScript" alt="Hey, I'm Joshua. FiveM scripts in Lua, websites in PHP and JavaScript, Discord bots in Python, desktop pets in TypeScript." />
 </p>
 
-<!-- ────────────────────────────  BUTTONS  ──────────────────────────── -->
 <p align="center">
-  <a href="https://einfachdev.de"><img src="assets/btn-website.svg" height="46" alt="einfachdev.de" /></a>
-  &nbsp;
-  <a href="https://discord.com/users/267311011520970752"><img src="assets/btn-discord.svg" height="46" alt="Discord" /></a>
-  &nbsp;
-  <img src="https://api.visitorbadge.io/api/visitors?path=github.com%2FEinfachDevYT&label=VIEWS&labelColor=%230D0B14&countColor=%23A855F7&style=for-the-badge" height="46" alt="Profile Views" />
+  <a href="https://clyve.dev"><img src="assets/card-shop.svg" width="49%" alt="Clyve.dev, my shop" /></a>
+  <a href="https://vionrp.eu"><img src="assets/card-rp.svg" width="49%" alt="VionRP, our German GTA Enhanced RP server" /></a>
+  <a href="https://discord.com/users/267311011520970752"><img src="assets/card-discord.svg" width="49%" alt="Message me on Discord" /></a>
+  <a href="https://einfachdev.de"><img src="assets/card-portfolio.svg" width="49%" alt="einfachdev.de, my website" /></a>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-<!-- ════════════════════════════  ÜBER MICH  ════════════════════════════ -->
-<h2 align="center">🌸 &nbsp;Über mich</h2>
+<h2 align="center">About me</h2>
 
-<table align="center" border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td width="96" valign="middle"><img src="assets/petals-l.svg" width="92" alt="" /></td>
-    <td valign="middle">
-      <table border="0" cellpadding="6">
-        <tr>
-          <td>👋 &nbsp;<b>Name</b></td>
-          <td>Joshua</td>
-        </tr>
-        <tr>
-          <td>📍 &nbsp;<b>Standort</b></td>
-          <td>Saarland, Deutschland</td>
-        </tr>
-        <tr>
-          <td>🧑‍💻 &nbsp;<b>Rolle</b></td>
-          <td>Developer</td>
-        </tr>
-        <tr>
-          <td>🎯 &nbsp;<b>Fokus</b></td>
-          <td>
-            <img src="https://img.shields.io/badge/FiveM_Scripts-0D0B14?style=flat-square&logo=fivem&logoColor=A855F7&labelColor=0D0B14" />
-            <img src="https://img.shields.io/badge/Websites-0D0B14?style=flat-square&logo=googlechrome&logoColor=A855F7&labelColor=0D0B14" />
-            <img src="https://img.shields.io/badge/Discord_Bots-0D0B14?style=flat-square&logo=discord&logoColor=A855F7&labelColor=0D0B14" />
-          </td>
-        </tr>
-        <tr>
-          <td>💬 &nbsp;<b>Sprachen</b></td>
-          <td>
-            <img src="https://img.shields.io/badge/Lua-0D0B14?style=flat-square&logo=lua&logoColor=C4B5FD&labelColor=0D0B14" />
-            <img src="https://img.shields.io/badge/Python-0D0B14?style=flat-square&logo=python&logoColor=C4B5FD&labelColor=0D0B14" />
-            <img src="https://img.shields.io/badge/PHP-0D0B14?style=flat-square&logo=php&logoColor=C4B5FD&labelColor=0D0B14" />
-            <img src="https://img.shields.io/badge/JavaScript-0D0B14?style=flat-square&logo=javascript&logoColor=C4B5FD&labelColor=0D0B14" />
-          </td>
-        </tr>
-      </table>
-    </td>
-    <td width="96" valign="middle"><img src="assets/petals-r.svg" width="92" alt="" /></td>
-  </tr>
-</table>
+<p align="center">
+  I'm <b>Joshua</b>, born in 2005, a developer from Saarland, Germany.<br/>
+  I build things for roleplay servers, the web and Discord, and host them on my own servers.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Lua-1A1430?style=for-the-badge&logo=lua&logoColor=C4B5FD" alt="Lua" />
+  <img src="https://img.shields.io/badge/Python-1A1430?style=for-the-badge&logo=python&logoColor=C4B5FD" alt="Python" />
+  <img src="https://img.shields.io/badge/PHP-1A1430?style=for-the-badge&logo=php&logoColor=C4B5FD" alt="PHP" />
+  <img src="https://img.shields.io/badge/JavaScript-1A1430?style=for-the-badge&logo=javascript&logoColor=C4B5FD" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-1A1430?style=for-the-badge&logo=typescript&logoColor=C4B5FD" alt="TypeScript" />
+</p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-<!-- ════════════════════════════  WAS ICH BAUE  ════════════════════════════ -->
-<h2 align="center">🏮 &nbsp;Was ich baue</h2>
+<h2 align="center">Meet Tomo</h2>
+
+<p align="center">
+  <a href="https://github.com/EinfachDevYT/tomo"><img src="https://github.com/EinfachDevYT/tomo/raw/main/docs/banner.png" width="100%" alt="Tomo, a small purple pixel creature, in four different outfits" /></a>
+</p>
+
+<p align="center">
+  <b>A tiny coworker who lives on top of your message box.</b><br/>
+  He codes when Claude codes. He takes more breaks than Claude does.
+</p>
+
+<p align="center">
+  <a href="https://github.com/EinfachDevYT/tomo"><img src="https://github.com/EinfachDevYT/tomo/raw/main/docs/work.gif" width="80%" alt="Tomo types on a laptop, eats a pizza, hits a bug and jumps when Claude is done" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/EinfachDevYT/tomo"><b>Give him a desk →</b></a><br/>
+  <sub>A mod for Claude Code in the Claude desktop app. Unofficial, not affiliated with Anthropic.</sub>
+</p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+<h2 align="center">What I build</h2>
 
 <table align="center">
   <tr>
     <td width="33%" valign="top" align="center">
       <h3>🚗 FiveM Scripts</h3>
-      <sub>Performante, saubere Resources für Roleplay-Server — von Jobs über UIs bis hin zu Custom Props &amp; Maps.</sub>
+      Clean, fast resources for roleplay servers: jobs, UIs, custom props and maps.
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🌐 Websites</h3>
-      <sub>Moderne Web-Plattformen mit Dashboards, Auth &amp; Ticket-Systemen — selbstgehostet auf eigenen Servern.</sub>
+      Web platforms with dashboards, logins and ticket systems, self-hosted.
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🤖 Discord Bots</h3>
-      <sub>discord.py Bots mit Cog-Struktur: Tickets, Bewerbungen, Verify, Welcome, Rollen-Management &amp; mehr.</sub>
+      Tickets, applications, verification, welcome messages and role management.
     </td>
   </tr>
 </table>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-<!-- ════════════════════════════  TECH STACK  ════════════════════════════ -->
-<h2 align="center">⚡ &nbsp;Tech Stack</h2>
+<h2 align="center">Tech stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=lua,python,php,js,html,css,tailwind&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,nginx,linux,debian,ubuntu,docker&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=discord,git,github,vscode,blender,cloudflare&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=lua,python,php,js,ts,html,css,tailwind&theme=dark" alt="Lua, Python, PHP, JavaScript, TypeScript, HTML, CSS, Tailwind" /><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,nginx,linux,debian,ubuntu,docker&theme=dark" alt="MySQL, SQLite, Nginx, Linux, Debian, Ubuntu, Docker" /><br/>
+  <img src="https://skillicons.dev/icons?i=discord,git,github,vscode,blender,cloudflare&theme=dark" alt="Discord, Git, GitHub, VS Code, Blender, Cloudflare" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=EinfachDevYT&hide_border=true&border_radius=18&background=0D0B14&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=C4B5FD&currStreakNum=F7F3FF&sideNums=F7F3FF&dates=C4B5FD&stroke=6D28D9" alt="GitHub contribution streak" />
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-<!-- ════════════════════════════  STATS  ════════════════════════════ -->
-<h2 align="center">📊 &nbsp;GitHub Stats</h2>
+<h2 align="center">Let's build something</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=EinfachDevYT&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=A855F7&icon_color=A855F7&text_color=C4B5FD&rank_icon=github" />
+  Need a script, a website or a bot?<br/>
+  Start here, or <a href="https://discord.com/users/267311011520970752">message me on Discord</a>.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=EinfachDevYT&hide_border=true&background=0D0B14&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=C4B5FD&currStreakNum=F7F3FF&sideNums=F7F3FF&dates=C4B5FD&stroke=6D28D9" />
+  <a href="https://clyve.dev"><img src="assets/cta.svg" height="52" alt="Start a project" /></a>
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
-
-<!-- ════════════════════════════  KONTAKT  ════════════════════════════ -->
-<h2 align="center">📮 &nbsp;Kontakt &amp; Aufträge</h2>
-
 <p align="center">
-  Du brauchst ein Script, eine Website oder einen Bot? Schreib mir einfach! 🌸<br/><br/>
-  <a href="https://clyve.dev"><img src="assets/btn-cta.svg" height="50" alt="Auftrag anfragen" /></a>
-</p>
-
-<!-- ════════════════════════════  FOOTER  ════════════════════════════ -->
-<p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Danke fürs Vorbeischauen — crafted in the void" />
+  <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by" />
 </p>
