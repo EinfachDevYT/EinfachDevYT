@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="EinfachDev: FiveM scripts, websites and Discord bots">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="EinfachDev: FiveM scripts, props and MLOs, Discord bots">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#110D1E"/><stop offset="1" stop-color="#07060F"/></linearGradient>
 <linearGradient id="wm" x1="0" y1="0" x2="0" y2="1"><stop offset=".25" stop-color="#F7F3FF"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
@@ -21,7 +21,7 @@
 <text x="610" y="65.500" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="1.800" fill="#E9D5FF">AVAILABLE FOR PROJECTS</text>
 <text x="600" y="166" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="72" font-weight="800" letter-spacing="8" fill="url(#wm)">EINFACHDEV</text>
 <g clip-path="url(#wc)"><rect y="90" width="130" height="100" fill="url(#sh)" transform="skewX(-18)" x="150"><animate attributeName="x" values="150;1050;1050" keyTimes="0;.45;1" dur="6s" repeatCount="indefinite"/></rect></g>
-<text x="600" y="207" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="2.500" fill="#C4B5FD">FiveM Scripts &#160;&#8226;&#160; Websites &#160;&#8226;&#160; Discord Bots</text>
+<text x="600" y="207" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="2.500" fill="#C4B5FD">FiveM Scripts &#160;&#8226;&#160; Props &amp; MLOs &#160;&#8226;&#160; Discord Bots</text>
 <rect x="440" y="226" width="320" height="2" fill="url(#ln)"/>
 <circle cy="227" cx="470" r="9" fill="url(#gd)"><animate attributeName="cx" values="470;730;470" dur="7s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1"/></circle>
 <text x="600" y="258" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#9A8CBA">DEVELOPER &#8226; SAARLAND, GERMANY</text>

@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="assets/void-hero.svg" width="100%" alt="EinfachDev: FiveM scripts, websites and Discord bots. Developer from Saarland, Germany." />
+  <img src="assets/void-banner.svg" width="100%" alt="EinfachDev: FiveM scripts, props and MLOs, Discord bots. Developer from Saarland, Germany." />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=A855F7&center=true&vCenter=true&width=620&lines=Hey%2C+I'm+Joshua+%F0%9F%91%8B;FiveM+scripts+in+Lua;Websites+in+PHP+%26+JavaScript;Discord+bots+in+Python;Desktop+pets+in+TypeScript" alt="Hey, I'm Joshua. FiveM scripts in Lua, websites in PHP and JavaScript, Discord bots in Python, desktop pets in TypeScript." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=A855F7&center=true&vCenter=true&width=620&lines=Hey%2C+I'm+Joshua+%F0%9F%91%8B;FiveM+scripts+in+Lua;Props+%26+MLOs+for+FiveM;Discord+bots+in+Python;Desktop+pets+in+TypeScript" alt="Hey, I'm Joshua. FiveM scripts in Lua, props and MLOs for FiveM, Discord bots in Python, desktop pets in TypeScript." />
 </p>
 
 <p align="center">
-  <a href="https://clyve.dev"><img src="assets/card-clyve.svg" width="49%" alt="Clyve.dev, my shop for props, MLOs and Discord bots" /></a>
+  <a href="https://clyve.dev"><img src="assets/card-clyve-shop.svg" width="49%" alt="Clyve.dev, my shop for props, MLOs and Discord bots" /></a>
   <a href="https://vionrp.eu"><img src="assets/card-rp.svg" width="49%" alt="VionRP, our German GTA Enhanced RP server" /></a>
   <a href="https://discord.com/users/267311011520970752"><img src="assets/card-discord.svg" width="49%" alt="Message me on Discord" /></a>
   <a href="https://einfachdev.de"><img src="assets/card-portfolio.svg" width="49%" alt="einfachdev.de, my website" /></a>
@@ -19,7 +19,8 @@
 
 <p align="center">
   I'm <b>Joshua</b>, born in 2005, a developer from Saarland, Germany.<br/>
-  I build things for roleplay servers, the web and Discord, and host them on my own servers.
+  I own <a href="https://clyve.dev">Clyve.dev</a>, a shop for props, MLOs and Discord bots.<br/>
+  I also write FiveM scripts. Websites are just a hobby these days.
 </p>
 
 <p align="center">
@@ -60,11 +61,11 @@
   <tr>
     <td width="33%" valign="top" align="center">
       <h3>🚗 FiveM Scripts</h3>
-      Clean, fast resources for roleplay servers: jobs, UIs, custom props and maps.
+      Clean, fast resources for roleplay servers, from jobs to UIs.
     </td>
     <td width="33%" valign="top" align="center">
-      <h3>🌐 Websites</h3>
-      Web platforms with dashboards, logins and ticket systems, self-hosted.
+      <h3>🏠 Props &amp; MLOs</h3>
+      Custom props, interiors and maps for roleplay servers.
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🤖 Discord Bots</h3>
