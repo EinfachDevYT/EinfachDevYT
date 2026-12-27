@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/visits-left.svg" height="40" alt="" /><img src="https://hits.sh/github.com/EinfachDevYT.svg?style=for-the-badge&label=VISITS&extraCount=113&color=6D28D9&labelColor=1A1430" height="40" alt="Profile visits" /><img src="assets/visits-right.svg" height="40" alt="" />
+  <img src="assets/visits-eye.svg" height="28" alt="" /><img src="https://hits.sh/github.com/EinfachDevYT.svg?style=for-the-badge&label=VISITS&extraCount=111&color=6D28D9&labelColor=1A1430" height="28" alt="Profile visits" /><img src="assets/visits-live.svg" height="28" alt="" />
 </p>
 
 <p align="center"><img src="assets/void-divider.svg" width="100%" alt="" /></p>
