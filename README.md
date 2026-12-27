@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://clyve.dev"><img src="assets/card-shop.svg" width="49%" alt="Clyve.dev, my shop" /></a>
+  <a href="https://clyve.dev"><img src="assets/card-clyve.svg" width="49%" alt="Clyve.dev, my shop for props, MLOs and Discord bots" /></a>
   <a href="https://vionrp.eu"><img src="assets/card-rp.svg" width="49%" alt="VionRP, our German GTA Enhanced RP server" /></a>
   <a href="https://discord.com/users/267311011520970752"><img src="assets/card-discord.svg" width="49%" alt="Message me on Discord" /></a>
   <a href="https://einfachdev.de"><img src="assets/card-portfolio.svg" width="49%" alt="einfachdev.de, my website" /></a>
@@ -92,7 +92,7 @@
 <h2 align="center">Let's build something</h2>
 
 <p align="center">
-  Need a script, a website or a bot?<br/>
+  Need props, an MLO or a Discord bot?<br/>
   Start here, or <a href="https://discord.com/users/267311011520970752">message me on Discord</a>.
 </p>
 
