@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="EinfachDev: FiveM scripts, websites and Discord bots. Developer from Saarland, Germany." />
+  <img src="assets/void-hero.svg" width="100%" alt="EinfachDev: FiveM scripts, websites and Discord bots. Developer from Saarland, Germany." />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <a href="https://einfachdev.de"><img src="assets/card-portfolio.svg" width="49%" alt="einfachdev.de, my website" /></a>
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="assets/void-divider.svg" width="100%" alt="" /></p>
 
 <h2 align="center">About me</h2>
 
@@ -30,7 +30,7 @@
   <img src="https://img.shields.io/badge/TypeScript-1A1430?style=for-the-badge&logo=typescript&logoColor=C4B5FD" alt="TypeScript" />
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="assets/void-divider.svg" width="100%" alt="" /></p>
 
 <h2 align="center">Meet Tomo</h2>
 
@@ -52,7 +52,7 @@
   <sub>A mod for Claude Code in the Claude desktop app. Unofficial, not affiliated with Anthropic.</sub>
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="assets/void-divider.svg" width="100%" alt="" /></p>
 
 <h2 align="center">What I build</h2>
 
@@ -73,7 +73,7 @@
   </tr>
 </table>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="assets/void-divider.svg" width="100%" alt="" /></p>
 
 <h2 align="center">Tech stack</h2>
 
@@ -87,7 +87,7 @@
   <img src="https://streak-stats.demolab.com?user=EinfachDevYT&hide_border=true&border_radius=18&background=0D0B14&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=C4B5FD&currStreakNum=F7F3FF&sideNums=F7F3FF&dates=C4B5FD&stroke=6D28D9" alt="GitHub contribution streak" />
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="assets/void-divider.svg" width="100%" alt="" /></p>
 
 <h2 align="center">Let's build something</h2>
 
@@ -101,5 +101,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+  <img src="assets/void-footer.svg" width="100%" alt="Thanks for stopping by" />
 </p>
